@@ -61,8 +61,8 @@ if fichier is not None:
     st.subheader("Alertes détectées")
     alertes = resultat[resultat["decision"] == "ATTAQUE"].sort_values(
         "score_attaque", ascending=False
-    )
+    ) 
     colonnes_vue = [c for c in ["proto", "service", "state", "dur", "sbytes",
                                 "dbytes", "score_attaque", "decision"]
                     if c in alertes.columns]
-    st.dataframe(alertes[colonnes_vue], use_container_width=True)
+    st.dataframe(alertes[colonnes_vue], width="stretch")
