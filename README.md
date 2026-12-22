@@ -191,7 +191,7 @@ so results may not transfer to real network traffic.
 
 ## Author
 
-**Votre Prénom NOM**, Computer Science student (Bachelor), specialized in networks and artificial intelligence.
+**Ndeye ladara Sembene**, Computer Science student (Bachelor), specialized in networks and artificial intelligence.
 GitHub: [ladaraM](https://github.com/ladaraM)
 
 ## Ethical use
