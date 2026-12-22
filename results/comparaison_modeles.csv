@@ -1,4 +1,4 @@
 Modèle,Accuracy,Precision,Recall,F1
-Decision Tree,0.896,0.982,0.863,0.919
-Random Forest,0.901,0.988,0.864,0.922
-XGBoost,0.902,0.988,0.866,0.923
+Decision Tree,0.865,0.825,0.957,0.886
+Random Forest,0.873,0.82,0.985,0.895
+XGBoost,0.872,0.821,0.981,0.894
